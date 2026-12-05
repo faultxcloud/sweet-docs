@@ -193,13 +193,11 @@ Script batch untuk Operating System Windows
 Windows user = run `.bat`
 {% endhint %}
 
-<i class="fa-memo-circle-info">:memo-circle-info:</i> **MIUI 12**
+<i class="fa-memo-circle-info">:memo-circle-info:</i> **MIUI 12 - 14**
 
-{% file src="/broken/files/4HmzLR9BB4Jfq05C7co0" %}
+[**Download**](https://github.com/TriHermawan/RedmiNote10Pro/tree/main/script)
 
-<i class="fa-memo-circle-info">:memo-circle-info:</i> **MIUI 13 - 14**
-
-{% file src="/broken/files/SO6qdzZ4oEDHaXOPUogr" %}
+<figure><img src="../.gitbook/assets/Screenshot 2026-12-05 at 10.13.54@2x.png" alt=""><figcaption></figcaption></figure>
 
 ### <i class="fa-apple">:apple:</i> macOS / <i class="fa-linux">:linux:</i> Linux
 
@@ -268,13 +266,11 @@ chmod +x .sh
 ```
 {% endhint %}
 
-<i class="fa-memo-circle-info">:memo-circle-info:</i> **MIUI 12**
+<i class="fa-memo-circle-info">:memo-circle-info:</i> **MIUI 12 - 14**
 
-{% file src="/broken/files/8IoM64dDmeE4J8Mi7AwW" %}
+[**Download**](https://github.com/TriHermawan/RedmiNote10Pro/tree/main/script)
 
-<i class="fa-memo-circle-info">:memo-circle-info:</i> **MIUI 13 - 14**
-
-{% file src="/broken/files/HqiG8ZH1xhVrWedQUEy9" %}
+<figure><img src="../.gitbook/assets/Screenshot 2026-12-05 at 10.13.54@2x.png" alt=""><figcaption></figcaption></figure>
 
 ***
 
