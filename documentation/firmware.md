@@ -7,10 +7,6 @@ icon: folder-arrow-down
 
 ## Firmware Only
 
-{% hint style="info" %}
-If the link below doesn't work, try this [**mirror**](https://github.com/faultxcloud/fx.fw.rn10p/releases)
-{% endhint %}
-
 | Region                   | Version          | Link                                                                                                                                                                                                                                                                                                                                         |
 | ------------------------ | ---------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Global                   | 4.0.8.0.TKFMIXM  | [Download](https://cloud03.faultx.workers.dev/0:/Firmware/Firmware%20Only%20\(FW\)/Global%20\(MI\)/14.0.8/fw_sweet_miui_SWEETGlobal_V14.0.8.0.TKFMIXM_3e19ed98ed_13.0.zip?a=view) \| [Mirror](https://github.com/faultxcloud/fx.fw.rn10p/releases/download/Global/fw_sweet_miui_SWEETGlobal_V14.0.8.0.TKFMIXM_3e19ed98ed_13.0.zip)           |
@@ -20,8 +16,6 @@ If the link below doesn't work, try this [**mirror**](https://github.com/faultxc
 
 ***
 
-## Firmware + Vendor&#x20;
-
-**Download**
-
-{% embed url="https://sourceforge.net/projects/sweet-fw-vendor/files/" %}
+{% hint style="info" %}
+Jika ingin download **Firmware + Vendor** bisa langsung ke link ➜ [**Download**](https://sourceforge.net/projects/sweet-fw-vendor/files/)
+{% endhint %}
