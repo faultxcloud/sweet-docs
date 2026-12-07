@@ -29,7 +29,7 @@ Sebelum flash MIUI ROM:
    * Flash ROM PixelOS
    * Format data ➜ YES
    * Reboot system
-3. Flash [ROM MIUI 13 / 14](../miui/download-miui-rom.md) Type: Recovery
+3. Flash [ROM MIUI 13 / 14](../miui-rom-and-miflash-tools/download-miui-rom.md) Type: Recovery
    * Flash ROM MIUI
    * Format data ➜ YES
    * Reboot system

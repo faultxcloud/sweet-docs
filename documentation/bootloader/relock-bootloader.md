@@ -58,7 +58,7 @@ Tujuannya adalah untuk memastikan bahwa saat kamu menggunakan MIUI, kamu tidak a
 ### Download Fastboot ROM
 
 Cari ROM model:\
-sweet (Global / EEA / Indonesia) → [**Download**](../miui/download-miui-rom.md) `.tgz`
+sweet (Global / EEA / Indonesia) → [**Download**](../miui-rom-and-miflash-tools/download-miui-rom.md) `.tgz`
 
 Ekstrak file `.tgz`
 {% endstep %}

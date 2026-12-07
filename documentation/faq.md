@@ -111,7 +111,7 @@ Tidak.
 
 <summary>Dimana saya bisa download Official MIUI untuk Redmi Note 10 Pro?</summary>
 
-[download-miui-rom.md](miui/download-miui-rom.md "mention")
+[download-miui-rom.md](miui-rom-and-miflash-tools/download-miui-rom.md "mention")
 
 </details>
 
@@ -143,9 +143,9 @@ Tidak bisa.
 
 <summary>Cara Flash ROM MIUI agar tetap kondisi Unlock Bootlader (UBL)</summary>
 
-[#install-stock-rom-miui-via-miflash](miui/download-miui-rom.md#install-stock-rom-miui-via-miflash "mention")
+[#install-stock-rom-miui-via-miflash](miui-rom-and-miflash-tools/download-miui-rom.md#install-stock-rom-miui-via-miflash "mention")
 
-[#install-stock-rom-miui-via-orangefox](miui/download-miui-rom.md#install-stock-rom-miui-via-orangefox "mention")
+[#install-stock-rom-miui-via-orangefox](miui-rom-and-miflash-tools/download-miui-rom.md#install-stock-rom-miui-via-orangefox "mention")
 
 </details>
 
@@ -161,7 +161,7 @@ Tidak bisa.
 
 <summary>Install Custom Recovery (OrangeFox) agar Permanen di MIUI</summary>
 
-[Broken link](/broken/pages/UQXlHmwexHLm3M9VlAYK "mention")
+[orangefox.md](custom-recovery/orangefox.md "mention")
 
 </details>
 

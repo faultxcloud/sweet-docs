@@ -22,12 +22,7 @@ Semua modifikasi dilakukan **atas risiko masing-masing**. Selalu **backup data k
 
 ***
 
-* [**FAQ**](faq.md) _(Frequently Asked Questions)_
-* [**Download MIUI ROM**](miui/download-miui-rom.md)
-* [**Tools**](tools/)
-* [**Custom Recovery**](custom-recovery/)
-* [**Firmware**](firmware.md)
-* [**Custom ROM**](custom-rom/)
+<table data-view="cards"><thead><tr><th data-type="content-ref"></th></tr></thead><tbody><tr><td><a href="faq.md">faq.md</a></td></tr><tr><td><a href="miui-rom-and-miflash-tools/">miui-rom-and-miflash-tools</a></td></tr><tr><td><a href="tools/">tools</a></td></tr><tr><td><a href="custom-recovery/">custom-recovery</a></td></tr><tr><td><a href="firmware.md">firmware.md</a></td></tr><tr><td><a href="custom-rom/">custom-rom</a></td></tr></tbody></table>
 
 ***
 
