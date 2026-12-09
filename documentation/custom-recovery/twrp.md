@@ -1,11 +1,11 @@
 # TWRP
 
-## TWRP Official
+### TWRP Official
 
 {% hint style="success" %}
 [Nebrassy](https://dl.twrp.me/sweet/)
 
-&#x20;<i class="fa-android">:android:</i> 11 - 12 | <i class="fa-file-code">:file-code:</i> .img&#x20;
+Support android: 11 - 12 `img`
 {% endhint %}
 
 | Version     | Link                                                           |
@@ -18,33 +18,33 @@
 
 ***
 
-## TWRP Unofficial
+### TWRP Unofficial
 
-### Kewl TWRP
+#### Kewl TWRP
 
 {% hint style="success" icon="circle-user" %}
 Pulkit&#x20;
 
-<i class="fa-android">:android:</i> 12 - 13 | <i class="fa-file-code">:file-code:</i> .img
+Support android: 12 -13 `img`
 {% endhint %}
 
 <a href="https://sourceforge.net/projects/android-sweet/files/recovery/" class="button primary medium">Download</a>
 
 ***
 
-### TWRP by Aryan
+#### TWRP by Aryan
 
 {% hint style="success" icon="circle-user" %}
 Aryan
 
-&#x20;<i class="fa-android">:android:</i> 12 - 13 | <i class="fa-file-code">:file-code:</i> .img
+Support android: 12 -13 `img`
 {% endhint %}
 
 <a href="https://sourceforge.net/projects/twrp-releases/files/Sweet/" class="button primary medium">Download</a>
 
 ***
 
-## Installation
+### Installation
 
 {% hint style="info" %}
 #### Note
@@ -57,19 +57,19 @@ Aryan
 
 {% stepper %}
 {% step %}
-### Masuk Fastboot Mode
+**Masuk Fastboot Mode**
 
 Matikan HP. Tekan & tahan **Volume Bawah + Power** sampai muncul logo Fastboot. Hubungkan HP ke laptop.
 {% endstep %}
 
 {% step %}
-### Flash via PC / Laptop
+**Flash via PC / Laptop**
 
 Ketik `fastboot flash recovery` (beri spasi sekali), lalu drag (seret) dan drop (lepas) file TWRP dari Windows Explorer langsung ke dalam jendela CMD. Tekan Enter.
 {% endstep %}
 
 {% step %}
-### Reboot to TWRP
+**Reboot to TWRP**
 
 Setelah sukses, masuk ke TWRP dengan cara Tekan & tahan **Volume Atas + Power** sampai muncul logo TWRP
 {% endstep %}

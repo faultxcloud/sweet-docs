@@ -12,7 +12,7 @@ Fungsinya adalah untuk memastikan bahwa perangkat keras dan perangkat lunak pera
 ***
 
 {% hint style="warning" %}
-Setelah download, ekstrak flie `.rar`
+Setelah download, ekstrak flie  `rar`
 {% endhint %}
 
 | Filename | sweet\_factory\_images\_FACTORY-SWEET-0425\_11.0.rar                                                                                                                                                                              |

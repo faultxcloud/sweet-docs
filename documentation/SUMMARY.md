@@ -10,6 +10,7 @@
   * [Relock Bootloader](bootloader/relock-bootloader.md "Relock Bootloader")
 * [Custom Recovery](custom-recovery/README.md)
   * [OrangeFox](custom-recovery/orangefox.md)
+  * [Copy of OrangeFox](custom-recovery/copy-of-orangefox.md)
   * [TWRP](custom-recovery/twrp.md)
 * [MIUI ROM & MiFlash Tools](miui-rom-and-miflash-tools/README.md)
   * [Download MIUI ROM](miui-rom-and-miflash-tools/download-miui-rom.md "Download MIUI ROM")

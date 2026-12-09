@@ -5,7 +5,9 @@ tags:
 
 # OrangeFox
 
-## OrangeFox Official
+### Official
+
+#### R12.x\_x
 
 {% hint style="success" icon="circle-user" %}
 Mostafameesr
@@ -13,17 +15,9 @@ Mostafameesr
 [XDA](https://xdaforums.com/t/recovery-12-16-official-orangefox-recovery-project-for-redmi-note-10-pro-sweet.4785214/) • [Support](https://t.me/ProjectNeom_Support)
 {% endhint %}
 
-### R12.x.x
-
 {% hint style="info" %}
 You must flash the zip file for this release; do not just flash the recovery image in the zip file.
 {% endhint %}
-
-Support android: 12 - 17
-
-* Full support for Android 12, 13, 14, 15, 16, and 17 Decryption.
-* Universal File System Support: Fully supports both EROFS and EXT4 partitions.
-* Supports MIUI / HyperOS OTA updates.
 
 <details>
 
@@ -55,17 +49,31 @@ If you already have a custom recovery (TWRP/OrangeFox):\
 
 </details>
 
-<a href="https://orangefox.download/device/61e6c2efeff912e9c6328516" class="button primary medium">Download OrangeFox R12.x.x</a>
+{% tabs %}
+{% tab title="R12.x_x" %}
+Support android: 12 - 17
+
+* Full support for Android 12, 13, 14, 15, 16, and 17 Decryption.
+* Universal File System Support: Fully supports both EROFS and EXT4 partitions.
+* Supports MIUI / HyperOS OTA updates.
+
+<a href="https://orangefox.download/device/61e6c2efeff912e9c6328516" class="button primary medium">Download</a>
+{% endtab %}
+{% endtabs %}
 
 ***
 
-## OrangeFox Unofficial
+### OrangeFox Unofficial
+
+#### R11.1\_7
 
 {% hint style="success" icon="circle-user" %}
 [Aryan](https://github.com/basamaryan/android_device_xiaomi_sweet-TWRP/releases/tag/R11.1_7)
 {% endhint %}
 
-### R11.1\_7
+{% tabs %}
+{% tab title="R11.1_7" %}
+**EROFSCompression**
 
 {% hint style="info" %}
 **Changelog:**\
@@ -75,11 +83,17 @@ If you already have a custom recovery (TWRP/OrangeFox):\
 • Updated the kernel
 {% endhint %}
 
-<a href="https://github.com/basamaryan/android_device_xiaomi_sweet-TWRP/releases/download/R11.1_7/OrangeFox-R11.1_7-Unofficial-sweet-EROFSCompression.zip" class="button primary medium">Download R11.1_7 (EROFSCompression)</a>
+<a href="https://github.com/basamaryan/android_device_xiaomi_sweet-TWRP/releases/download/R11.1_7/OrangeFox-R11.1_7-Unofficial-sweet-EROFSCompression.zip" class="button primary medium">Download</a>
+{% endtab %}
+
+{% tab title="Second Tab" %}
+
+{% endtab %}
+{% endtabs %}
 
 ***
 
-### R11.1\_6
+#### R11.1\_6
 
 {% hint style="info" %}
 **Changelog:**\
@@ -88,12 +102,33 @@ If you already have a custom recovery (TWRP/OrangeFox):\
 • Fixed an issue where some apps had issues with the storage permission
 {% endhint %}
 
-| R11.1\_6 (PixelOS Official) | SDcardFS deprecated, FUSE passthrough, EROFS, and F2FS compression. | [Downlaod](https://github.com/basamaryan/android_device_xiaomi_sweet-TWRP/releases/download/R11.1_6/OrangeFox-R11.1_6-Unofficial-sweet-EROFSCompression.zip) |
-| --------------------------- | ------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| R11.1\_6 (MIUI / crDroid)   | MIUI / custom ROMs like crDroid (official)                          | [Download](https://github.com/basamaryan/android_device_xiaomi_sweet-TWRP/releases/download/R11.1_6/OrangeFox-R11.1_6-Unofficial-sweet-MIUI.zip)             |
-| R11.1\_6 (LineageOS)        | (LineageOS Official) SDcardFS deprecated and FUSE passthrough.      | [Download](https://github.com/basamaryan/android_device_xiaomi_sweet-TWRP/releases/download/R11.1_6/OrangeFox-R11.1_6-Unofficial-sweet.zip)                  |
+{% tabs %}
+{% tab title="PixelOS Official" %}
+SDcardFS deprecated, FUSE passthrough, EROFS, and F2FS compression.
 
-#### Archive (Aryan)
+Filename: `OrangeFox-R11.1_6-Unofficial-sweet-EROFSCompression.zip`
+
+<a href="https://github.com/basamaryan/android_device_xiaomi_sweet-TWRP/releases/download/R11.1_6/OrangeFox-R11.1_6-Unofficial-sweet-EROFSCompression.zip" class="button primary medium">Download</a>
+{% endtab %}
+
+{% tab title="MIUI/crDroid" %}
+MIUI / custom ROMs like crDroid (Official)
+
+Filename: `OrangeFox-R11.1_6-Unofficial-sweet-MIUI.zip`
+
+<a href="https://github.com/basamaryan/android_device_xiaomi_sweet-TWRP/releases/download/R11.1_6/OrangeFox-R11.1_6-Unofficial-sweet-MIUI.zip" class="button primary medium">Download</a>
+{% endtab %}
+
+{% tab title="LineageOS" %}
+(LineageOS Official) SDcardFS deprecated and FUSE passthrough.
+
+Filename: `OrangeFox-R11.1_6-Unofficial-sweet.zip`
+
+<a href="https://github.com/basamaryan/android_device_xiaomi_sweet-TWRP/releases/download/R11.1_6/OrangeFox-R11.1_6-Unofficial-sweet.zip" class="button primary medium">Download</a>
+{% endtab %}
+{% endtabs %}
+
+### Archive (Aryan)
 
 {% embed url="https://github.com/basamaryan/android_device_xiaomi_sweet-TWRP/releases/" %}
 
@@ -101,13 +136,13 @@ If you already have a custom recovery (TWRP/OrangeFox):\
 
 ***
 
-## Installation
+### Installation
 
 {% hint style="danger" %}
 Selalu **backup** data penting! menghindari dari hal yang tidak diinginkan.
 {% endhint %}
 
-### Persiapan Awal  <a href="#persiapan-awal" id="persiapan-awal"></a>
+**Persiapan Awal**&#x20;
 
 Sebelum memulai, pastikan kamu sudah menyiapkan hal-hal berikut:
 
@@ -123,14 +158,14 @@ Sebelum memulai, pastikan kamu sudah menyiapkan hal-hal berikut:
 
 {% stepper %}
 {% step %}
-### Persiapan File&#x20;
+**Persiapan File**&#x20;
 
 * Copy file `.zip` OrangeFox yang utuh ke dalam MicroSD atau Penyimpanan Internal HP kamu.
 * Pastikan file TWRP sudah di download.
 {% endstep %}
 
 {% step %}
-### Masuk ke Mode Fastboot&#x20;
+**Masuk ke Mode Fastboot**&#x20;
 
 * Matikan Redmi Note 10 Pro kamu.
 * Tekan dan tahan **Tombol Power** + **Volume Bawah** secara bersamaan sampai muncul logo kelinci Mi (Fastboot).
@@ -138,7 +173,7 @@ Sebelum memulai, pastikan kamu sudah menyiapkan hal-hal berikut:
 {% endstep %}
 
 {% step %}
-### Flash Recovery melalui PC&#x20;
+**Flash Recovery melalui PC**&#x20;
 
 1. Buka CMD / **Command Prompt**&#x20;
 2.  Cek apakah perangkat terdeteksi dengan mengetik: _(Jika muncul kode angka / huruf, berarti terkoneksi)._<br>
@@ -154,7 +189,7 @@ Sebelum memulai, pastikan kamu sudah menyiapkan hal-hal berikut:
 {% endstep %}
 
 {% step %}
-### Booting ke OrangeFox&#x20;
+**Booting ke OrangeFox**&#x20;
 
 * Tekan dan tahan **Tombol Power** + **Volume Atas** pada HP.
 * Segera setelah logo MI muncul, lepas tombol Power tetapi tetap tahan **Volume Atas** sampai logo TWRP muncul.
@@ -169,7 +204,7 @@ _Otomatis hp akan reboot dan masuk ke TWRP._
 {% endstep %}
 
 {% step %}
-### Flash OrangeFox&#x20;
+**Flash OrangeFox**&#x20;
 
 Agar OrangeFox tidak hilang/agar permanen (tertimpa recovery bawaan) saat HP dinyalakan, kamu harus melakukan flash file zip-nya di dalam OrangeFox:
 

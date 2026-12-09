@@ -39,7 +39,7 @@ Data akan terhapus, pastikan backup!
 
 ***
 
-## Regional & Kode ROM  <a href="#redmi-note-10-pro--regional--kode-rom" id="redmi-note-10-pro--regional--kode-rom"></a>
+### Regional & Kode ROM  <a href="#redmi-note-10-pro--regional--kode-rom" id="redmi-note-10-pro--regional--kode-rom"></a>
 
 {% hint style="info" %}
 Regional → Indonesia (**ID**) → 14.0.2.0.TKF**ID**XM
@@ -58,11 +58,11 @@ Regional → Indonesia (**ID**) → 14.0.2.0.TKF**ID**XM
 
 ***
 
-## Download
+### Download
 
 Di bawah ini adalah daftar tautan download untuk ROM MIUI resmi. Pastikan kamu memilih region yang sesuai (Global/ID) dan tipe file yang benar (Recovery atau Fastboot).
 
-### INDONESIA
+#### INDONESIA
 
 | MIUI Version | 14.0.2.0.TKFIDXM                                                                                                                                                                                 |
 | ------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -83,7 +83,7 @@ Di bawah ini adalah daftar tautan download untuk ROM MIUI resmi. Pastikan kamu m
 
 ***
 
-### GLOBAL <a href="#global-mi" id="global-mi"></a>
+#### GLOBAL <a href="#global-mi" id="global-mi"></a>
 
 | MIUI Version | 14.0.9.0.TKFMIXM                                                                                                      |
 | ------------ | --------------------------------------------------------------------------------------------------------------------- |
@@ -121,7 +121,7 @@ Di bawah ini adalah daftar tautan download untuk ROM MIUI resmi. Pastikan kamu m
 
 ***
 
-### EUROPE <a href="#europe-eueea" id="europe-eueea"></a>
+#### EUROPE <a href="#europe-eueea" id="europe-eueea"></a>
 
 | MIUI Version | 14.0.9.0.TKFEUXM                                                                                                                                                                                   |
 | ------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -150,7 +150,7 @@ Di bawah ini adalah daftar tautan download untuk ROM MIUI resmi. Pastikan kamu m
 
 ***
 
-### RUSSIA <a href="#russia-ru" id="russia-ru"></a>
+#### RUSSIA <a href="#russia-ru" id="russia-ru"></a>
 
 | MIUI Version | 14.0.2.0.TKFRUXM                                                                                                                                                                                 |
 | ------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -179,7 +179,7 @@ Di bawah ini adalah daftar tautan download untuk ROM MIUI resmi. Pastikan kamu m
 
 ***
 
-### TURKEY <a href="#turkey-tr" id="turkey-tr"></a>
+#### TURKEY <a href="#turkey-tr" id="turkey-tr"></a>
 
 | MIUI Version | 14.0.2.0.TKFTRXM                                                                                                                                                                                 |
 | ------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -210,7 +210,7 @@ Di bawah ini adalah daftar tautan download untuk ROM MIUI resmi. Pastikan kamu m
 
 ***
 
-### TAIWAN <a href="#taiwan-tw" id="taiwan-tw"></a>
+#### TAIWAN <a href="#taiwan-tw" id="taiwan-tw"></a>
 
 | MIUI Version | 14.0.4.0.TKFTWXM                                                                                                                                                                                 |
 | ------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -239,7 +239,7 @@ Di bawah ini adalah daftar tautan download untuk ROM MIUI resmi. Pastikan kamu m
 
 ***
 
-### INDIA  <a href="#india-in" id="india-in"></a>
+#### INDIA  <a href="#india-in" id="india-in"></a>
 
 {% hint style="info" %}
 Redmi Note 10 Pro / Pro Max India
@@ -272,7 +272,22 @@ Redmi Note 10 Pro / Pro Max India
 
 ***
 
-## Install Stock ROM MIUI via MiFlash&#x20;
+### Perbedaan Script
+
+| Script                      | Fungsi                             |
+| --------------------------- | ---------------------------------- |
+| flash\_all                  | Flash bersih + hapus data          |
+| flash\_all\_except\_storage | Flash tanpa hapus internal storage |
+| flash\_all\_lock            | Flash + relock bootloader          |
+
+Untuk device modifikasi/custom ROM:
+
+* Hindari `flash_all_lock`
+* Bisa hardbrick jika ROM tidak sesuai
+
+***
+
+### Install Stock ROM MIUI via MiFlash&#x20;
 
 ***
 
@@ -302,7 +317,7 @@ Pastikan driver [adb & fastboot](../tools/adb-and-fastboot.md) sudah terinstall 
 
 {% stepper %}
 {% step %}
-#### Download Fastboot ROM resmi
+**Download Fastboot ROM resmi**
 
 * Pastikan pilih type **Fastboot** `.tgz`\
   → [Download](download-miui-rom.md#redmi-note-10-pro--regional--kode-rom)
@@ -310,7 +325,7 @@ Pastikan driver [adb & fastboot](../tools/adb-and-fastboot.md) sudah terinstall 
 {% endstep %}
 
 {% step %}
-#### Masuk mode Fastboot
+**Masuk mode Fastboot**
 
 * Matikan HP
 * Tekan dan tahan **Volume Down + Power**
@@ -318,27 +333,27 @@ Pastikan driver [adb & fastboot](../tools/adb-and-fastboot.md) sudah terinstall 
 {% endstep %}
 
 {% step %}
-#### Jalankan MiFlash
+**Jalankan MiFlash**
 
 * Buka aplikasi **Xiaomi MiFlash Tool**
 * Klik **Select** → arahkan ke folder Fastboot ROM (folder yang berisi images)
 * Pastikan tipe **flash** di bawah pilih: **Clean All**
 
-| Opsi               | Status Bootlaoder            | Kondisi Data         |
-| ------------------ | ---------------------------- | -------------------- |
-| **Clean All**      | **Tetap Terbuka (Unlocked)** | **Terhapus Total**   |
-| Save User Data     | Tetap Terbuka (Unlocked)     | Aman (Tidak Dihapus) |
-| Clean All and Lock | Dikunci Kembali (Relocked)   | Terhapus Total       |
+| Opsi               | Status Bootloader          | Kondisi Data         |
+| ------------------ | -------------------------- | -------------------- |
+| Clean All          | Tetap Terbuka (Unlocked)   | Terhapus Total       |
+| Save User Data     | Tetap Terbuka (Unlocked)   | Aman (Tidak Dihapus) |
+| Clean All and Lock | Dikunci Kembali (Relocked) | Terhapus Total       |
 {% endstep %}
 
 {% step %}
-#### **Klik Flash**&#x20;
+**Klik Flash**&#x20;
 
-Tunggu proses selesai hingga: <i class="fa-circle-check" style="color:$primary;">:circle-check:</i> <mark style="color:$primary;">**FLASH DONE**</mark>
+Tunggu proses selesai hingga:  <mark style="color:$success;">**FLASH DONE**</mark>
 {% endstep %}
 
 {% step %}
-#### Reboot
+**Reboot**
 
 Device akan Reboot otomatis.
 {% endstep %}
@@ -346,7 +361,7 @@ Device akan Reboot otomatis.
 
 ***
 
-## Install Stock ROM MIUI via OrangeFox  <a href="#install-stock-rom-miui-via-orangefox" id="install-stock-rom-miui-via-orangefox"></a>
+### Install Stock ROM MIUI via OrangeFox  <a href="#install-stock-rom-miui-via-orangefox" id="install-stock-rom-miui-via-orangefox"></a>
 
 {% hint style="success" %}
 Jika kamu flash rom menggunakan OrangeFox, maka OrangeFox akan tetap ada atau tertanam menggantikan stock recovery dari MIUI.
@@ -372,7 +387,7 @@ Data akan terhapus, pastikan backup!
 
 {% stepper %}
 {% step %}
-#### Download OrangeFox
+**Download OrangeFox**
 
 [OrangeFox R11.1\_6 MIUI](https://github.com/basamaryan/android_device_xiaomi_sweet-TWRP/releases/download/R11.1_6/OrangeFox-R11.1_6-Unofficial-sweet-MIUI.zip) _<mark style="color:$info;">Unofficial by Aryan</mark>_
 
@@ -380,25 +395,25 @@ atau bisa juga menggunakan [Orangefox Official](https://orangefox.download/devic
 {% endstep %}
 
 {% step %}
-#### Flash ROM MIUI
+**Flash ROM MIUI**
 
 Flash Official ROM MIUI `.zip`
 {% endstep %}
 
 {% step %}
-#### Format Data
+**Format Data**
 
 Format data ➜ "YES"
 {% endstep %}
 
 {% step %}
-#### Reboot
+**Reboot**
 
 Reboot System jika flash ROM tidak ada error.
 {% endstep %}
 
 {% step %}
-#### Done!
+**Done!**
 
 Tunggu proses ini akan memakan waktu beberapa menit.
 {% endstep %}
@@ -406,7 +421,7 @@ Tunggu proses ini akan memakan waktu beberapa menit.
 
 ***
 
-## Install Stock ROM MIUI via Script `.bat` atau `.sh` <a href="#install-stock-rom-miui-via-orangefox" id="install-stock-rom-miui-via-orangefox"></a>
+### Install Stock ROM MIUI via Script `.bat` atau `.sh` <a href="#install-stock-rom-miui-via-orangefox" id="install-stock-rom-miui-via-orangefox"></a>
 
 {% hint style="info" %}
 Pastikan driver [adb & fastboot](../tools/adb-and-fastboot.md) sudah terinstall dengan benar.
@@ -434,54 +449,41 @@ Di dalam folder Fastboot ROM biasanya ada:
 
 <figure><img src="../.gitbook/assets/Screenshot 2026-05-18 at 12.50.59@2x.png" alt="" width="375"><figcaption></figcaption></figure>
 
-#### <i class="fa-microsoft">:microsoft:</i> Windows
+##### <i class="fa-microsoft">:microsoft:</i> Windows
 
 * `flash_all.bat`
 * `flash_all_except_storage.bat`
 * `flash_all_lock.bat`
 
-#### <i class="fa-apple">:apple:</i> macOS atau <i class="fa-linux">:linux:</i> Linux
+##### <i class="fa-apple">:apple:</i> macOS atau <i class="fa-linux">:linux:</i> Linux
 
 * `flash_all.sh`
 * `flash_all_except_storage.sh`
 * `flash_all_lock.sh`
 
-#### Perbedaan Script
-
-| Script                      | Fungsi                             |
-| --------------------------- | ---------------------------------- |
-| flash\_all                  | Flash bersih + hapus data          |
-| flash\_all\_except\_storage | Flash tanpa hapus internal storage |
-| flash\_all\_lock            | Flash + relock bootloader          |
-
-Untuk device modifikasi/custom ROM:
-
-* Hindari `flash_all_lock`
-* Bisa hardbrick jika ROM tidak sesuai
-
 ***
 
-### <i class="fa-microsoft">:microsoft:</i> Windows `.bat`
+#### <i class="fa-microsoft">:microsoft:</i> Windows `.bat`
 
 {% stepper %}
 {% step %}
-#### Masuk Fastboot Mode
+**Masuk Fastboot Mode**
 
 Volume Down + Power
 {% endstep %}
 
 {% step %}
-#### Sambungkan ke PC
+**Sambungkan ke PC**
 {% endstep %}
 
 {% step %}
-#### Jalankan Script
+**Jalankan Script**
 
 Double Click: `flash_all.bat`
 {% endstep %}
 
 {% step %}
-#### Tunggu Sampai Selesai
+**Tunggu Sampai Selesai**
 
 Device akan reboot otomatis.
 {% endstep %}
@@ -489,23 +491,23 @@ Device akan reboot otomatis.
 
 ***
 
-### <i class="fa-apple">:apple:</i> macOS atau <i class="fa-linux">:linux:</i> Linux `.sh`
+#### <i class="fa-apple">:apple:</i> macOS atau <i class="fa-linux">:linux:</i> Linux `.sh`
 
 {% stepper %}
 {% step %}
-#### Masuk Fastboot Mode
+**Masuk Fastboot Mode**
 
 Volume Down + Power
 {% endstep %}
 
 {% step %}
-#### Sambungkan ke PC
+**Sambungkan ke PC**
 
 
 {% endstep %}
 
 {% step %}
-#### Masuk Folder ROM
+**Masuk Folder ROM**
 
 ```
 cd ~/Downloads/miui_rom
@@ -513,7 +515,7 @@ cd ~/Downloads/miui_rom
 {% endstep %}
 
 {% step %}
-#### Beri Permission
+**Beri Permission**
 
 ```
 chmod +x *.sh
@@ -521,7 +523,7 @@ chmod +x *.sh
 {% endstep %}
 
 {% step %}
-#### Jalankan Script
+**Jalankan Script**
 
 ```
 sudo ./flash_all.sh
@@ -529,7 +531,7 @@ sudo ./flash_all.sh
 {% endstep %}
 
 {% step %}
-#### Tunggu Sampai Selesai
+**Tunggu Sampai Selesai**
 
 Device akan reboot otomatis.
 {% endstep %}

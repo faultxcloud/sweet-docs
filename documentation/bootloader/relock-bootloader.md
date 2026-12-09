@@ -58,9 +58,9 @@ Tujuannya adalah untuk memastikan bahwa saat kamu menggunakan MIUI, kamu tidak a
 ### Download Fastboot ROM
 
 Cari ROM model:\
-sweet (Global / EEA / Indonesia) → [**Download**](../miui-rom-and-miflash-tools/download-miui-rom.md) `.tgz`
+sweet (Global / EEA / Indonesia) → [**Download**](../miui-rom-and-miflash-tools/download-miui-rom.md)  `tgz`
 
-Ekstrak file `.tgz`
+Ekstrak file `tgz`
 {% endstep %}
 
 {% step %}
@@ -87,7 +87,7 @@ Download: [MiFlash](../tools/xiaomi-tools.md#miflash-tools)
 | **Clean All and Lock** | **Dikunci Kembali (Relocked)** | **Terhapus Total**   |
 
 * Click **Flash** dan tunggu hingga proses flasing selesai hingga akan muncul: \
-  <i class="fa-circle-check" style="color:$primary;">:circle-check:</i> <mark style="color:$primary;">**Flash Done!**</mark>
+  <mark style="color:$success;">**Flash Done**</mark>
 * Device akan otomatis Reboot.
 {% endstep %}
 {% endstepper %}
